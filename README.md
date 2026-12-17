@@ -81,3 +81,9 @@ streamlit run app.py
 
 If a live source is unreachable from the server, the app falls back to a dated snapshot and labels it
 *Fallback snapshot* in the Sources tab; manual overrides are always available.
+
+## License
+
+Copyright (c) 2026 Obinna Charles Asinugo. All rights reserved.
+
+This is proprietary software. No permission is granted to copy, modify, distribute or use it without written permission. See [LICENSE](LICENSE).
